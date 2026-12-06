@@ -1,6 +1,6 @@
 title: Alkoholfrei-Tracker
-description: Impressum und Datenschutzerklärung der iOS-App Alkoholfrei-Tracker
+description: Privates Tagebuch für alkoholfreie Tage. Offline, ohne Konto.
 url: https://gcipar.github.io
 baseurl: /alkoholfrei-legal
-theme: jekyll-theme-minimal
-show_downloads: false
+# Nach der Freigabe die App-Store-Adresse eintragen, zum Beispiel:
+# app_store_url: https://apps.apple.com/app/id0000000000
